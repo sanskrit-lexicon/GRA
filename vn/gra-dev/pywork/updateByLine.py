@@ -96,6 +96,11 @@ def update(filein,changein,fileout):
  # counter for each type ('new','ins','del') of change record
  counter = {}
  for change in changes:
+  # line numbers start at 1: refuse 0/negatives, else recs[-1]
+  # silently edits the LAST line and exits 0 (H8842)
+  if lnum < 1:
+   print("lnum error: ",change.lnumstr)
+   exit(1)
   lnum = int(change.lnumstr)
   irec = lnum - 1 # since lnum assumed to start at 1
   try:
