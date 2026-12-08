@@ -10,6 +10,10 @@ ready for a dated entry.
 
 ## [Unreleased]
 
+### Fixed
+- 2026-12-08 H8842 — `vn/gra-dev/pywork/updateByLine.py`: отказ на номер
+  строки < 1 (раньше `0` молча правил ПОСЛЕДНЮЮ строку и выходил с кодом 0).
+
 ### Changed
 - 2026-09-20 H5174 — docs/SUBWORKFLOW_MANUAL.md: новая секция §3.6 «gra-dev —
   the gra9 display prototype» (runbook крупнейшей файловой массы репо):
